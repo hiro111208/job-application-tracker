@@ -5,3 +5,9 @@ services:
       - "8000:8000"
     volumes:
       - ./app:/app
+      - app_data:/app/data
+    environment:
+      DATABASE_URL: sqlite:////app/data/app.db
+
+volumes:
+  app_data:

@@ -7,7 +7,7 @@
 ## Tech Stack
 
 - Framework: FastAPI
-- Database: PostgreSQL
+- Database: SQLite
 - Containerisation: Docker
 - Testing: pytest
 - Version control: Git
